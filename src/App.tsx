@@ -10,6 +10,7 @@ import {Navbar} from './components/Navbar';
 import {AboutSection} from './sections/AboutSection';
 import {ClassesSection} from './sections/ClassesSection';
 import {ClosingSection} from './sections/ClosingSection';
+import {CompetitionsSection} from './sections/CompetitionsSection';
 import {EventsSection} from './sections/EventsSection';
 import {HeroSection} from './sections/HeroSection';
 import {ScheduleSection} from './sections/ScheduleSection';
@@ -69,6 +70,7 @@ export default function App() {
         <ServantsSection onOpenLightbox={openLightbox} />
         <ScheduleSection />
         <EventsSection onOpenLightbox={openLightbox} />
+        <CompetitionsSection onOpenLightbox={openLightbox} />
         <ClosingSection onOpenLightbox={openLightbox} />
       </main>
       <Footer />

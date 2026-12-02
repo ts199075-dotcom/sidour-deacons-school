@@ -13,6 +13,7 @@ const NAV_ITEMS: NavItem[] = [
   {id: 'subjects', label: 'المواد والمراحل'},
   {id: 'servants', label: 'الخدام'},
   {id: 'schedule', label: 'المواعيد والأنشطة'},
+  {id: 'competitions', label: 'المبادرات والمسابقات'},
 ];
 
 interface NavbarProps {
@@ -35,7 +36,7 @@ export function Navbar({isDark, onToggleTheme}: NavbarProps) {
   }, []);
 
   useEffect(() => {
-    const sectionIds = ['hero', 'about', 'subjects', 'classes', 'servants', 'schedule', 'events', 'closing'];
+    const sectionIds = ['hero', 'about', 'subjects', 'classes', 'servants', 'schedule', 'events', 'competitions', 'closing'];
     const observer = new IntersectionObserver(
       (entries) => {
         const visible = entries
@@ -44,7 +45,8 @@ export function Navbar({isDark, onToggleTheme}: NavbarProps) {
         if (visible.length > 0) {
           const id = visible[0].target.id;
           if (id === 'classes') setActiveSection('subjects');
-          else if (id === 'events' || id === 'closing') setActiveSection('schedule');
+          else if (id === 'events') setActiveSection('schedule');
+          else if (id === 'closing') setActiveSection('competitions');
           else setActiveSection(id);
         }
       },
@@ -91,7 +93,7 @@ export function Navbar({isDark, onToggleTheme}: NavbarProps) {
         </a>
 
         {/* Zone 2: Navigation Links (Desktop) */}
-        <nav aria-label="التنقل الرئيسي" className="hidden lg:flex items-center gap-7">
+        <nav aria-label="التنقل الرئيسي" className="hidden lg:flex items-center gap-5 xl:gap-7">
           {NAV_ITEMS.map((item) => {
             const isActive = activeSection === item.id;
             return (

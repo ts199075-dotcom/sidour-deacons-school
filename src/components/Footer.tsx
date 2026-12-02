@@ -10,6 +10,7 @@ const FOOTER_LINKS = [
   {href: '#servants', label: 'الخدام'},
   {href: '#schedule', label: 'مواعيد المدرسة'},
   {href: '#events', label: 'الحفلات والأنشطة'},
+  {href: '#competitions', label: 'المبادرات والمسابقات'},
   {href: '#closing', label: 'رسالتنا وهدفنا'},
 ];
 
