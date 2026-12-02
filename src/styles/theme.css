@@ -1,0 +1,54 @@
+:root {
+  --color-canvas: #faf8f3;
+  --color-surface: #ffffff;
+  --color-surface-warm: #f2ede2;
+  --color-royal: #1b49c8;
+  --color-royal-deep: #0e2460;
+  --color-crimson: #8a1624;
+  --color-gold: #c89b2b;
+  --color-gold-bright: #e6c24b;
+  --color-ink: #161b2e;
+  --color-ink-muted: #525a70;
+  --color-border: rgba(14, 36, 96, 0.1);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.25rem;
+}
+
+body {
+  font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  overflow-x: hidden;
+}
+
+.font-display-ar {
+  font-family: 'Amiri', 'Cairo', serif;
+}
+
+.font-coptic {
+  font-family: 'Noto Sans Coptic', 'Amiri', serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "مدرسة ثيؤدور للشمامسة",
+  "description": "الموقع الرسمي لمدرسة ثيؤدور للشمامسة بكنيسة رئيس الملائكة الجليل ميخائيل والأمير تادرس الشطبي - الألحان والطقس واللغة القبطية والمحفوظات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
