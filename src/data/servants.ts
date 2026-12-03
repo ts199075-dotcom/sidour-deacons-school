@@ -98,7 +98,7 @@ export const SERVANT_DEPARTMENTS: ServantDepartment[] = [
       },
       {
         id: 'coptic-5',
-        name: 'تاسوني كاترين',
+        name: 'تاسوني كاترين موريس',
         image: asset('image_1c8e4d97.png'),
         bio: 'خادمة اللغة القبطية بمدرسة ثيؤدور للشمامسة',
       },
@@ -112,7 +112,7 @@ export const SERVANT_DEPARTMENTS: ServantDepartment[] = [
     servants: [
       {
         id: 'rites-1',
-        name: 'باصون نبيل',
+        name: 'باصون نبيل منير',
         image: asset('image_32adbd27.png'),
         bio: 'خادم الطقس والمحفوظات بمدرسة ثيؤدور للشمامسة',
       },
