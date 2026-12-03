@@ -1,3 +1,4 @@
+
 export interface ClergyPortrait {
   id: string;
   roleTitle: string;
@@ -7,11 +8,13 @@ export interface ClergyPortrait {
   position?: 'right' | 'left' | 'center';
 }
 
+const asset = (path: string) => `${import.meta.env.BASE_URL}assets/aistudio/${path}`;
+
 export const SCHOOL_INFO = {
   name: 'مدرسة ثيؤدور للشمامسة',
   copticName: 'ⲡⲓⲁⲛⲍⲏⲃ ⲛ̀ⲧⲉ ⲑⲉⲟ̀ⲇⲱⲣ ⲛ̀ⲛⲓⲇⲓⲁⲕⲱⲛ',
   churchName: 'كنيسة رئيس الملائكة الجليل ميخائيل والأمير تادرس الشطبي',
-  logo: '/assets/aistudio/WhatsApp_Image_2026-12-02_at_3.48.38_PM_7057e3ff.jpeg',
+  logo: asset('WhatsApp_Image_2026-12-02_at_3.48.38_PM_7057e3ff.jpeg'),
   welcomeTitle: 'مرحباً بكم في مدرسة ثيؤدور للشمامسة',
   blessingStatement:
     'بصلوات صاحب القداسة البابا المعظم الأنبا تواضروس الثاني، وشريكه في الخدمة الرسولية أبينا الأسقف المكرم الأنبا ميخائيل... تقدم كنيسة رئيس الملائكة الجليل ميخائيل والأمير تادرس الشطبي، تحت إشراف أبينا المحبوب أبونا مينا عبد الشهيد، مدرسة ثيؤدور للشمامسة.',
@@ -31,7 +34,7 @@ export const CLERGY_PORTRAITS: {
     roleTitle: 'صاحب القداسة البابا المعظم',
     name: 'قداسة البابا تواضروس الثاني',
     subtitle: 'بابا الإسكندرية وبطريرك الكرازة المرقسية',
-    image: '/assets/aistudio/image_32e46481.png',
+    image: asset('image_32e46481.png'),
     position: 'right',
   },
   bishop: {
@@ -39,7 +42,7 @@ export const CLERGY_PORTRAITS: {
     roleTitle: 'أبينا الأسقف المكرم',
     name: 'نيافة الحبر الجليل الأنبا ميخائيل',
     subtitle: 'شريك قداسة البابا في الخدمة الرسولية',
-    image: '/assets/aistudio/WhatsApp_Image_2026-12-02_at_3.48.11_PM_f1c4b07b.jpeg',
+    image: asset('WhatsApp_Image_2026-12-02_at_3.48.11_PM_f1c4b07b.jpeg'),
     position: 'left',
   },
   supervisor: {
@@ -47,7 +50,7 @@ export const CLERGY_PORTRAITS: {
     roleTitle: 'تحت إشراف أبينا المحبوب',
     name: 'أبونا مينا عبد الشهيد',
     subtitle: 'كاهن كنيسة رئيس الملائكة ميخائيل والأمير تادرس الشطبي والمشرف على المدرسة',
-    image: '/assets/aistudio/image_3daf121b.png',
+    image: asset('image_3daf121b.png'),
     position: 'center',
   },
 };
@@ -89,7 +92,7 @@ export const CLOSING_GOAL_CONTENT = {
   eyebrow: 'رسالة المدرسة وهدفها السامي',
   quote:
     'هدفنا هو إنشاء خدام أمناء لأجل السيد المسيح والكنيسة، من خلال حفظ الألحان الجميلة واللغة القبطية والطقوس والمحفوظات.',
-  image: '/assets/aistudio/image_60ab5021.png',
+  image: asset('image_60ab5021.png'),
   imageAlt: 'نيافة الأنبا ميخائيل وأبونا مينا عبد الشهيد وخدام مدرسة ثيؤدور للشمامسة',
   caption: 'صورة تجمع نيافة الحبر الجليل الأنبا ميخائيل وأبونا المحبوب مينا عبد الشهيد وخدام المدرسة داخل الكنيسة',
 };

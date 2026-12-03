@@ -1,3 +1,4 @@
+
 /**
  * ملف بيانات الخدام
  * لإضافة خادم جديد أو تعديل اسمه أو صورته أو نبذته، قم بتعديل القائمة الخاصة بقسمه أدناه.
@@ -18,6 +19,8 @@ export interface ServantDepartment {
   servants: Servant[];
 }
 
+const asset = (path: string) => `${import.meta.env.BASE_URL}assets/aistudio/${path}`;
+
 export const SERVANT_DEPARTMENTS: ServantDepartment[] = [
   {
     id: 'hymns',
@@ -28,37 +31,37 @@ export const SERVANT_DEPARTMENTS: ServantDepartment[] = [
       {
         id: 'hymns-1',
         name: 'باصون كيرلس القس مينا',
-        image: '/assets/aistudio/image_9f11bc2f.png',
+        image: asset('image_9f11bc2f.png'),
         bio: 'خادم الألحان القبطية بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'hymns-2',
         name: 'باصون كيرلس هاني',
-        image: '/assets/aistudio/image_f9743ed4.png',
+        image: asset('image_f9743ed4.png'),
         bio: 'خادم الألحان القبطية بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'hymns-3',
-        name: 'باصون وليد',
-        image: '/assets/aistudio/image_7b6b9779.png',
+        name: 'باصون وليد عادل',
+        image: asset('image_7b6b9779.png'),
         bio: 'خادم الألحان القبطية بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'hymns-4',
-        name: 'باصون بولس',
-        image: '/assets/aistudio/image_5cd8f721.png',
+        name: 'باصون بولس خليل',
+        image: asset('image_5cd8f721.png'),
         bio: 'خادم الألحان القبطية بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'hymns-5',
         name: 'باصون جوزيف رزق',
-        image: '/assets/aistudio/image_18426e7b.png',
+        image: asset('image_18426e7b.png'),
         bio: 'خادم الألحان القبطية بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'hymns-6',
         name: 'باصون أنطونيوس ثروت',
-        image: '/assets/aistudio/image_c57b9023.png',
+        image: asset('image_c57b9023.png'),
         bio: 'خادم الألحان القبطية بمدرسة ثيؤدور للشمامسة',
       },
     ],
@@ -71,32 +74,32 @@ export const SERVANT_DEPARTMENTS: ServantDepartment[] = [
     servants: [
       {
         id: 'coptic-1',
-        name: 'تاسوني مادونا',
-        image: '/assets/aistudio/image_6c424aae.png',
+        name: 'تاسوني مادونا سعد',
+        image: asset('image_6c424aae.png'),
         bio: 'خادمة اللغة القبطية بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'coptic-2',
-        name: 'تاسوني أناسيمون',
-        image: '/assets/aistudio/image_06b5fe9c.png',
+        name: 'تاسوني أناسيمون رزق',
+        image: asset('image_06b5fe9c.png'),
         bio: 'خادمة اللغة القبطية بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'coptic-3',
         name: 'باصون روماني جرجس',
-        image: '/assets/aistudio/image_2673cc2a.png',
+        image: asset('image_2673cc2a.png'),
         bio: 'خادم اللغة القبطية بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'coptic-4',
-        name: 'تاسوني دميانة',
-        image: '/assets/aistudio/image_d87cb9ec.png',
+        name: 'تاسوني دميانة طلعت',
+        image: asset('image_d87cb9ec.png'),
         bio: 'خادمة اللغة القبطية بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'coptic-5',
         name: 'تاسوني كاترين',
-        image: '/assets/aistudio/image_1c8e4d97.png',
+        image: asset('image_1c8e4d97.png'),
         bio: 'خادمة اللغة القبطية بمدرسة ثيؤدور للشمامسة',
       },
     ],
@@ -110,37 +113,37 @@ export const SERVANT_DEPARTMENTS: ServantDepartment[] = [
       {
         id: 'rites-1',
         name: 'باصون نبيل',
-        image: '/assets/aistudio/image_32adbd27.png',
+        image: asset('image_32adbd27.png'),
         bio: 'خادم الطقس والمحفوظات بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'rites-2',
-        name: 'تاسوني نعمة',
-        image: '/assets/aistudio/image_e49088d7.png',
+        name: 'تاسوني نعمة يوسف',
+        image: asset('image_e49088d7.png'),
         bio: 'خادمة الطقس والمحفوظات بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'rites-3',
-        name: 'تاسوني يوستينا',
-        image: '/assets/aistudio/image_f7cc9602.png',
+        name: 'تاسوني يوستينا طلعت',
+        image: asset('image_f7cc9602.png'),
         bio: 'خادمة الطقس والمحفوظات بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'rites-4',
-        name: 'تاسوني ماريان',
-        image: '/assets/aistudio/image_b0a2d21e.png',
+        name: 'تاسوني ماريان مكرم',
+        image: asset('image_b0a2d21e.png'),
         bio: 'خادمة الطقس والمحفوظات بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'rites-5',
-        name: 'تاسوني ميرنا',
-        image: '/assets/aistudio/image_b7315b7b.png',
+        name: 'تاسوني ميرنا ملاك',
+        image: asset('image_b7315b7b.png'),
         bio: 'خادمة الطقس والمحفوظات بمدرسة ثيؤدور للشمامسة',
       },
       {
         id: 'rites-6',
-        name: 'تاسوني فيفيان',
-        image: '/assets/aistudio/image_efcaad57.png',
+        name:  'تاسوني فيفيان نبيل',
+        image: asset('image_efcaad57.png'),
         bio: 'خادمة الطقس والمحفوظات بمدرسة ثيؤدور للشمامسة',
       },
     ],

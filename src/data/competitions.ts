@@ -1,3 +1,4 @@
+
 /**
  * ملف بيانات المبادرات والمسابقات الجانبية للمدرسة
  * يمكنك تعديل النصوص أو إضافة أسماء الكتب والألحان أو تغيير الصور من هنا بسهولة.
@@ -34,7 +35,7 @@ export const SCHOOL_COMPETITIONS: SchoolCompetition[] = [
     motto: 'اقرأ... افهم... امتحن... ارتقِ',
     description:
       'مسابقة جانبية للمدرسة تهدف إلى الاستفادة وإخراج جيل متعلم وقارئ، من خلال ترسيخ عادة القراءة الهادفة والفهم الروحي لدى الشمامسة.',
-    image: '/assets/aistudio/WhatsApp_Image_2026-12-02_at_9.12.15_PM_fdbf22fa.jpeg',
+    image: `${import.meta.env.BASE_URL}assets/aistudio/WhatsApp_Image_2026-12-02_at_9.12.15_PM_fdbf22fa.jpeg`,
     imageAlt: 'شعار مبادرة اقرأ وارتقِ - كلمة الله تنير الطريق',
     highlights: [
       {
