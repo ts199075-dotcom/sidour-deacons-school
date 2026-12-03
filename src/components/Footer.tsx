@@ -1,4 +1,5 @@
-import {Calendar, Clock, Mail, MapPin, Phone} from 'lucide-react';
+
+import {Calendar, Clock, Facebook, Youtube, MapPin} from 'lucide-react';
 import {CONTACT_INFO, SCHOOL_INFO} from '../data/schoolInfo';
 import {WEEKLY_SCHEDULE} from '../data/schedule';
 
@@ -19,6 +20,7 @@ export function Footer() {
     <footer className="bg-[#0E2460] dark:bg-[#040919] text-slate-100 border-t-4 border-[#C89B2B]">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+
           {/* Brand Summary */}
           <div className="lg:col-span-5">
             <div className="flex items-center gap-4">
@@ -37,9 +39,11 @@ export function Footer() {
                 </p>
               </div>
             </div>
+
             <p className="mt-5 text-sm sm:text-base leading-relaxed text-slate-200 max-w-md">
               {SCHOOL_INFO.churchName} — {SCHOOL_INFO.heroShortNote}
             </p>
+
             <div className="mt-5 flex flex-wrap items-center gap-4 text-xs sm:text-sm text-[#E6C24B] tabular-nums">
               <span className="inline-flex items-center gap-1.5">
                 <Calendar className="h-4 w-4" />
@@ -77,26 +81,60 @@ export function Footer() {
             <h3 className="font-display-ar text-lg font-bold text-[#E6C24B] mb-4">
               بيانات التواصل والمقر
             </h3>
-            <ul className="space-y-3.5 text-sm text-slate-200">
+
+            <ul className="space-y-4 text-sm text-slate-200">
+
+              {/* Church Location */}
               <li className="flex items-start gap-3">
                 <MapPin className="h-4 w-4 mt-1 shrink-0 text-[#E6C24B]" />
-                <span>{CONTACT_INFO.churchAddress}</span>
+                <a
+                  href={CONTACT_INFO.churchLocationUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#E6C24B] transition-colors"
+                >
+                  {CONTACT_INFO.churchAddress}
+                  <span className="block text-xs text-[#E6C24B] mt-1">
+                    عرض الموقع على الخريطة
+                  </span>
+                </a>
               </li>
+
+              {/* Facebook */}
               <li className="flex items-start gap-3">
-                <Phone className="h-4 w-4 mt-1 shrink-0 text-[#E6C24B]" />
-                <span>{CONTACT_INFO.phone}</span>
+                <Facebook className="h-4 w-4 mt-1 shrink-0 text-[#E6C24B]" />
+                <a
+                  href={CONTACT_INFO.facebookUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#E6C24B] transition-colors"
+                >
+                  {CONTACT_INFO.facebookLabel}
+                </a>
               </li>
+
+              {/* YouTube */}
               <li className="flex items-start gap-3">
-                <Mail className="h-4 w-4 mt-1 shrink-0 text-[#E6C24B]" />
-                <span>{CONTACT_INFO.email}</span>
+                <Youtube className="h-4 w-4 mt-1 shrink-0 text-[#E6C24B]" />
+                <a
+                  href={CONTACT_INFO.youtubeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#E6C24B] transition-colors"
+                >
+                  قناة المدرسة على يوتيوب
+                </a>
               </li>
+
             </ul>
           </div>
         </div>
 
         <div className="mt-12 pt-6 border-t border-white/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-300">
           <p>{CONTACT_INFO.copyright}</p>
-          <p className="tabular-nums">جميع الحقوق محفوظة © {new Date().getFullYear()}</p>
+          <p className="tabular-nums">
+            جميع الحقوق محفوظة © {new Date().getFullYear()}
+          </p>
         </div>
       </div>
     </footer>

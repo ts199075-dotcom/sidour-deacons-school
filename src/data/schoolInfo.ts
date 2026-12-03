@@ -96,11 +96,11 @@ export const CLOSING_GOAL_CONTENT = {
   imageAlt: 'نيافة الأنبا ميخائيل وأبونا مينا عبد الشهيد وخدام مدرسة ثيؤدور للشمامسة',
   caption: 'صورة تجمع نيافة الحبر الجليل الأنبا ميخائيل وأبونا المحبوب مينا عبد الشهيد وخدام المدرسة داخل الكنيسة',
 };
-
 export const CONTACT_INFO = {
-  churchAddress: 'كنيسة رئيس الملائكة الجليل ميخائيل والأمير تادرس الشطبي (يمكن إضافة العنوان التفصيلي هنا)',
-  phone: 'سيتم إضافة رقم التواصل الخاص بإدارة المدرسة',
-  email: 'سيتم إضافة البريد الإلكتروني الرسمي لاحقاً',
+  churchAddress: 'كنيسة رئيس الملائكة الجليل ميخائيل والأمير تادرس الشطبي',
+  churchLocationUrl: "https://www.google.com/maps/place/29%C2%B051'03.9%22N+31%C2%B018'02.5%22E/@29.8510895,31.2981186,17z/data=!4m4!3m3!8m2!3d29.8510895!4d31.3006935?hl=en&entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D",
+  facebookUrl: 'https://www.facebook.com/share/1J2bRskzCq/?mibextid=wwXIfr',
+  youtubeUrl: 'https://www.youtube.com/@keroelkesmina40',
   facebookLabel: 'الصفحة الرسمية للكنيسة والمدرسة',
   copyright: 'مدرسة ثيؤدور للشمامسة — كنيسة رئيس الملائكة الجليل ميخائيل والأمير تادرس الشطبي',
 };
